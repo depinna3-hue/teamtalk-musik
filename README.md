@@ -1,6 +1,6 @@
-# TeamTalk Musik — Paket Terkunci
+# TeamTalk Musik
 
-Robot musik TeamTalk 5 versi Rust v0.4.1, dibagikan sebagai binary terkunci:
+Robot musik TeamTalk 5 versi Rust v0.4.1, dibagikan sebagai binary siap jalan:
 tinggal pasang dan jalankan, isi programnya tidak dibuka.
 
 **Developer: Emon**
@@ -28,6 +28,6 @@ otomatis sekali saja. Sesudah itu robot login dan masuk channel sendiri.
 - Linux x86-64 saja.
 - Cookies YouTube opsional: taruh `cookies.txt` format Netscape di folder
   ini lalu aktifkan `TT_COOKIES=cookies.txt` di `config.env`.
-- File inti robot terkunci dan dicek integritasnya saat start. Kalau file
+- File inti robot dicek integritasnya saat start. Kalau file
   inti berubah atau rusak, robot menolak jalan — pasang ulang paket resminya.
 - Jangan bagikan `config.env` dan `cookies.txt` kamu ke siapa pun.
