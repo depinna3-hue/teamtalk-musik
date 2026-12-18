@@ -1,0 +1,6 @@
+cookies.txt
+ffmpeg
+cache/
+.cache/
+TEAMTALK_DLL/libTeamTalk5.so
+*.log
